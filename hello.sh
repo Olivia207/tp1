@@ -1,4 +1,4 @@
 $hello.sh
 
 #! /bin/bash
-echo "Hello World"
+echo "Bonjour le monde"
